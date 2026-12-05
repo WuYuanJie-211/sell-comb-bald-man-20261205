@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "The Gentleman's Last Stand fine-tooth comb \u2014 $12. Your scalp retired early, but your fourteen eyebrow and beard hairs still report for duty daily; give the survivors the tool they deserve.";
+  "The Gentleman's Last Stand fine-tooth comb \u2014 $12. Your scalp retired early, but your fourteen eyebrow and beard hairs still report for duty daily; the survivors get a comb.";
 
 const MAX_CHARS = 199;
 if (LINE.length > MAX_CHARS) {
